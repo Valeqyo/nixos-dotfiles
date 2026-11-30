@@ -83,10 +83,10 @@ in
     pkgs-unstable.zed-editor
     pkgs-unstable.nil # nix
     pkgs-unstable.nixfmt # nix
-    pkgs-unstable.clang-tools # c
+    # pkgs-unstable.clang-tools # c
 
-    gcc         		  # il compilatore C
-    gdb         		  # debugger, per capire cosa fa il programma in memoria
+    # gcc         		  # il compilatore C
+    # gdb         		  # debugger, per capire cosa fa il programma in memoria
     # gnumake     		# per usare i Makefile (utile su progetti più grandi)
     # valgrind    		# trova bug di memoria, molto usato anche in security
     # binutils    		# objdump e altri tool per guardare l'assembly
