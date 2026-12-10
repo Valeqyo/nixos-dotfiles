@@ -143,9 +143,9 @@
     "show-passive-items": false,
     "reverse-direction": true,
     "orders": {
-      "ferdium": 1,
+      "udiskie": 1,
       "kdeconnect-indicator": 2,
-      "udiskie": 5,
+      "ferdium": 5,
       "openrgb": 7,
       "blueman": 9,
       "nm-applet": 10

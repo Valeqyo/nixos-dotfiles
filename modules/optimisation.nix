@@ -19,9 +19,12 @@
 								   # gamemoderun applicatio
 
   # Scheduler per reattività desktop/gaming
-  services.scx = {
+  services.scx-loader = {
     enable = true;
-    scheduler = "scx_lavd";
+    config = {
+      default_sched = "scx_lavd";
+      defualt_mode = "Auto";
+    };
   };
   
   # Impostazioni memoria/disco in stile CachyOS

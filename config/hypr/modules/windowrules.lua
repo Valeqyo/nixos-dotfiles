@@ -43,7 +43,7 @@ hl.window_rule({
 
 hl.window_rule({
     name  = "float-blueman",
-    match = { class = ".blueman-manager-wrapped" },
+    match = { class = "blueman-manager" },
     float = true,
     size  = "800 500",
     center = true,

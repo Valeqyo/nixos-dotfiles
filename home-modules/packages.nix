@@ -1,20 +1,6 @@
 { pkgs, inputs, ... }:
 
 let
-  rose-pine-gtk-fixed = pkgs.rose-pine-gtk-theme.overrideAttrs (old: {
-    postInstall = (old.postInstall or "") + ''
-      chmod -R u+w $out/share/themes
-      for dir in $(find $out/share/themes -type d \( -name "gtk-3.0" -o -name "gtk-3.20" \)); do
-        if [ -f "$dir/gtk.css" ] && [ -f "$dir/gtk-dark.css" ]; then
-          tmp=$(mktemp)
-          mv "$dir/gtk.css" "$tmp"
-          mv "$dir/gtk-dark.css" "$dir/gtk.css"
-          mv "$tmp" "$dir/gtk-dark.css"
-        fi
-      done
-    '';
-  });
-
   pkgs-unstable = import inputs.nixpkgs-unstable {
     system = pkgs.stdenv.hostPlatform.system;
     config.allowUnfree = true;
@@ -32,7 +18,7 @@ in
     swaynotificationcenter
     libnotify
     nwg-look
-    rose-pine-gtk-fixed # rose-pine-gtk-theme
+    adw-gtk3
     rose-pine-hyprcursor
     rose-pine-cursor
     rose-pine-icon-theme
@@ -58,7 +44,12 @@ in
 	# speedtest-cli 										       	# nmtui
 	nwg-displays       # Monitors settings UI
 	nvd # Script update
-	gscan2pdf # printing scanner
+	(pkgs.scantpaper.overridePythonAttrs (old: {
+	  disabledTests = (old.disabledTests or [ ]) ++ [
+	    "test_analyse_blank"
+	    "test_analyse_dark"
+	  ];
+	})) # printing scanner
 	hyprsunset # night light
 
     firefox

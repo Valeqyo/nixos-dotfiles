@@ -49,7 +49,6 @@
 
     # Enable "Silent boot"
     consoleLogLevel = 3;
-    initrd.verbose = false;
     kernelParams = [
       "quiet"
       "rd.udev.log_level=3"
@@ -66,5 +65,6 @@
   boot = {
   	# initrd.kernelModules = [ "nvidia" ];  # Artefatti nel boot
   	kernelPackages = pkgs.linuxPackages_latest;
+  	# kernelPackages = pkgs.linuxPackages;
   };
 }
