@@ -144,11 +144,11 @@
     "reverse-direction": true,
     "orders": {
       "udiskie": 1,
-      "kdeconnect-indicator": 2,
       "ferdium": 5,
       "openrgb": 7,
       "blueman": 9,
-      "nm-applet": 10
+      "nm-applet": 10,
+      "kdeconnect-indicator": 11
     }
   },
   "custom/notification": {
