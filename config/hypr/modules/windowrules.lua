@@ -241,7 +241,7 @@ hl.window_rule({
 
 hl.window_rule({
     name  = "ws-gaming-heroic",
-    match = { class = "heroic" },
+    match = { class = "com.heroicgameslauncher.hgl" },
     workspace = "6",
 })
 

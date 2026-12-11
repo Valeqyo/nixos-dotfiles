@@ -9,11 +9,11 @@
     options = [ "users" "exec" "nofail" "x-gvfs-show" ];
   };
   
-  fileSystems."/mnt/zame" = {
-    device = "/dev/disk/by-uuid/EFDF-56DC";
-    fsType = "exfat";
-    options = [ "users" "exec" "nofail" "x-gvfs-show" "uid=1000" ];
-  };
+  # fileSystems."/mnt/zame" = {
+  #   device = "/dev/disk/by-uuid/EFDF-56DC";
+  #   fsType = "exfat";
+  #   options = [ "users" "exec" "nofail" "x-gvfs-show" "uid=1000" ];
+  # };
 
   services.udisks2.enable = true;
 }
