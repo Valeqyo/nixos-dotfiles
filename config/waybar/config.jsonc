@@ -172,9 +172,10 @@
     "escape": true
   },
   "custom/capslock": {
+    "format": "{}",
     "exec": "~/.config/waybar/scripts/capslock.sh",
     "return-type": "json",
-    "interval": 0,
+    "interval": 0.1,
     "escape": true
   },
   "disk": {
