@@ -13,6 +13,7 @@
     pkgs.networkmanagerapplet
     pkgs.brightnessctl
     pkgs.gsettings-desktop-schemas
+    pkgs.sbctl # Secure boot
   ];
 
   programs.fish.enable = true; # Lascialo per forza
