@@ -18,6 +18,8 @@
   <property name="hidden-devices" type="array">
     <value type="string" value="fb79af8c-9799-418c-8ce2-2d11fe95ca1c"/>
     <value type="string" value="7173849a-5a34-42e5-9c02-9814388a6f28"/>
+    <value type="string" value="003830F83830EE72"/>
+    <value type="string" value="B2B62B37B62AFC0B"/>
   </property>
   <property name="last-side-pane" type="string" value="THUNAR_SIDEPANE_TYPE_SHORTCUTS"/>
   <property name="last-renamer-dialog-maximized" type="bool" value="true"/>

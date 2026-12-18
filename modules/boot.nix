@@ -30,12 +30,12 @@
         wallpaperStyle = "stretched";
         interface.brandingColor = "c4a7e7";
       };
-      # extraEntries = ''
-      #   /Windows
-      #   comment: Boot into Windows
-      #   protocol: efi
-      #   path: guid(90234430-13fd-4d48-92dc-11c4f2339516):/EFI/Microsoft/Boot/bootmgfw.efi
-      # '';
+	  extraEntries = ''
+	    /Windows
+	    comment: Boot into Windows
+	    protocol: efi
+	    path: guid(b6e4409c-fc02-4ede-83b3-ddd9ca4f4b1c):/EFI/Microsoft/Boot/bootmgfw.efi
+	  '';
       # efiInstallAsRemovable = true;
       secureBoot.enable = true;
     };
