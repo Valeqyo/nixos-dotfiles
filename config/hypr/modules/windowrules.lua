@@ -264,6 +264,12 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name  = "ws-minecraftjava-game",
+    match = { class = "com.mojang.minecraft" },
+    workspace = "7",
+})
+
+hl.window_rule({
     name  = "ws-minecrafbedrock-game",
     match = { class = "^$", title = "^Minecraft$" },
     workspace = "7",
