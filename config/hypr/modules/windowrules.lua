@@ -263,6 +263,12 @@ hl.window_rule({
     workspace = "7",
 })
 
+hl.window_rule({
+    name  = "ws-minecrafbedrock-game",
+    match = { class = "^$", title = "^Minecraft$" },
+    workspace = "7",
+})
+
 -- hl.window_rule({
 --     name  = "ws-gaming-minecraft",
 --     match = { class = "^Minecraft.*" },
